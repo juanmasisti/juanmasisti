@@ -1,54 +1,45 @@
-<h1 align="center">¡Hola, soy Juan Manuel Sisti! 👋</h1>
+# ¡Hola! Soy Juan Manuel Sisti 👋
 
-<div align="center">
-    <img src="https://streak-stats.demolab.com?user=juanmasisti&theme=highcontrast&border_radius=7&hide_border=true&exclude_days=Sun,Sat&card_width=467"/>
-</div>
+**Full Stack Developer | Estudiante de Licenciatura en Sistemas (UNLP)**
 
-## Web & Mobile Developer | Estudiante de Lic. en Sistemas (UNLP)
+Actualmente trabajo como desarrollador de software en Argentina, participando en el desarrollo y mantenimiento de aplicaciones web y móviles. Además, estoy finalizando el título intermedio de Analista Programador Universitario y cursando la Licenciatura en Sistemas en la Universidad Nacional de La Plata.
 
-- 📒 Actualmente trabajando con **Angular, Ionic, Node.js** en proyectos fullstack y mobile.
+## Sobre mí
 
-## About Me
+- +3 años de experiencia en desarrollo de software en entornos profesionales.
+- Experiencia desarrollando aplicaciones web y móviles en producción.
+- Especializado en desarrollo frontend con Angular e Ionic y backend con Node.js.
+- Experiencia en diseño e integración de APIs REST, bases de datos y servicios.
+- Interés en arquitectura de software, clean code y buenas prácticas de desarrollo.
+- En constante aprendizaje, explorando nuevas tecnologías y herramientas de automatización e IA.
 
-- 🌱 Siempre aprendiendo nuevas tecnologías y mejores prácticas.
-- 💡 Me interesa la programación clean code y el desarrollo ágil.
-- 🤝 Disfruto trabajar en equipo y compartir conocimiento.
-- 🎯 Enfocado en crecer profesionalmente y aportar valor en cada proyecto.
+## Stack Tecnológico
 
-## Technologies
+- **Frontend:** Angular, Ionic, TypeScript, JavaScript, HTML, CSS.
+- **Backend:** Node.js, LoopBack, Python.
+- **Bases de datos:** SQL, MySQL, MongoDB.
+- **Herramientas:** Git, GitHub, Docker, Postman.
+- **Otros:** REST APIs, Capacitor, Nx, Scrum.
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg" alt="Angular" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="NodeJS" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ionic/ionic-original.svg" alt="Ionic" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40"/>
-</div>
+## Experiencia
 
-## GitHub Stats
+**Software Developer | HMS**
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=juanmasisti&show_icons=true&theme=dark" alt="juanmasisti :: Profile Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=juanmasisti&langs_count=10&theme=dark&layout=compact" alt="juanmasisti :: Top Lenguajes"/>
-</div>
+- Desarrollo y mantenimiento de aplicaciones web y móviles.
+- Implementación de funcionalidades frontend y backend.
+- Desarrollo e integración de servicios y APIs REST.
+- Trabajo con Angular, Ionic, Node.js y arquitecturas basadas en servicios.
+- Participación en despliegues, mantenimiento y evolución de aplicaciones en producción.
+- Trabajo colaborativo bajo metodologías ágiles.
 
----
+## Formación
 
-## 📫 Contact 📫
+**Universidad Nacional de La Plata (UNLP)**
 
-<div align="center">
-  <a href="mailto:sistijuanmanuel@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836?style=flat-square&logo=Gmail&logoColor=white"/></a>
-  <a href="https://www.instagram.com/juanmasisti_/" target="blank"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=flat-square&logo=Instagram&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/juan-manuel-sisti-107109238/" target="blank"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=Linkedin&logoColor=white"/></a>
-</div>
+- **Licenciatura en Sistemas** — En curso.
+- **Analista Programador Universitario** — En etapa final.
 
----
+## Contacto
 
-> 💡 *Siempre buscando mejorar, aprender y crear soluciones que marquen la diferencia.*
+- **LinkedIn:** [linkedin.com/in/juan-manuel-sisti-107109238](https://www.linkedin.com/in/juan-manuel-sisti-107109238/)
+- **Email:** [sistijuanmanuel@gmail.com](mailto:sistijuanmanuel@gmail.com)
