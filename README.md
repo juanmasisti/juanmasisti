@@ -37,7 +37,7 @@ Actualmente trabajo como desarrollador de software en Argentina, participando en
 **Universidad Nacional de La Plata (UNLP)**
 
 - **Licenciatura en Sistemas** — En curso.
-- **Analista Programador Universitario** — En etapa final.
+- **Analista Programador Universitario** — Finalizado.
 
 ## Contacto
 
