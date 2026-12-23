@@ -2,7 +2,7 @@
 
 **Full Stack Developer | Estudiante de Licenciatura en Sistemas (UNLP)**
 
-Actualmente trabajo como desarrollador de software en Argentina, participando en el desarrollo y mantenimiento de aplicaciones web y móviles. Además, estoy finalizando el título intermedio de Analista Programador Universitario y cursando la Licenciatura en Sistemas en la Universidad Nacional de La Plata.
+Actualmente trabajo como desarrollador de software en Argentina, participando en el desarrollo y mantenimiento de aplicaciones web y móviles. Además, soy Analista Programador Universitario y estoy cursando la Licenciatura en Sistemas en la Universidad Nacional de La Plata.
 
 ## Sobre mí
 
